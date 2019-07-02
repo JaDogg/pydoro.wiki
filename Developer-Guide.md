@@ -1,9 +1,19 @@
-## Guideline 😈
+## Contributing 🏫
+* Anyone is welcome to send PRs/Issues.
+* If you are new to python try to communicate first on [gitter](https://gitter.im/pydoro/community) or send a pull request and we can discuss stuff there. 👌
+* Follow the coding guidelines mentioned below.
+
+## Coding guidelines 😈
 * [ ] Use `black .` to format the whole code base before committing.
 * [ ] Ensure you test the changes manually. 
-* [ ] Follow standard Python best practices. 
+* [ ] Follow standard Python best practices.
+* [ ] Avoid introducing any new library without discussing. 
 
-## How to change the tomato?
+## Appendix A: Important utils 🤔
+
+### How to change the tomato?
+I'm using below code to generate the `TOMATO` and `LOCATIONS` to replace.
+
 ```python
 from pprint import pprint
 TOMATO = r"""
