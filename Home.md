@@ -56,5 +56,20 @@ reset_all = a
 * **Limitation**: `Alt/Meta + x` - not supported.
 * **Limitation**: Key sequences are not supported.
 
+### CLI Arguments
+```
+usage: pydoro [-h] [-e] [--focus] [--no-clock] [--no-sound]
+
+Terminal Pomodoro Timer
+
+optional arguments:
+  -h, --help   show this help message and exit
+  -e, --emoji  If set, use tomato emoji instead of the ASCII art
+  --focus      focus mode: hides clock and mutes sounds (equivalent to --no-
+               clock and --no-sound)
+  --no-clock   hides clock
+  --no-sound   mutes all sounds
+```
+
 ## Developer Guide
 You can find the developer guide [here](https://github.com/JaDogg/pydoro/wiki/Developer-Guide).
