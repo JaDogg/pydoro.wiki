@@ -15,6 +15,9 @@
 ### Configuration
 * If `PYDORO_CONFIG_FILE` is set configuration is loaded from that location.
 * Default location is `~/.pydoro.ini` (Windows: `C:\Users\<User>\.pydoro.ini`)
+* Configuration with default values will be created if file doesn't exist.
+* This file must be writable from `pydoro`.
+* There are no validations yet so be warned! 💀
 
 #### Config INI
 ```ini
