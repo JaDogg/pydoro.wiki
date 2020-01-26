@@ -22,30 +22,30 @@
 #### Config INI
 ```ini
 [General]
-# Set this to True to disable clock animation
+; Set this to True to disable clock animation
 no_clock = False
-# Set this to True to disable sounds
+; Set this to True to disable sounds
 no_sound = False
-# Set this to True to enable emoji tomatoes
+; Set this to True to enable emoji tomatoes
 emoji = False
 
 [Time]
-# Tomatoes in a set usually this is a 4
+; Tomatoes in a set usually this is a 4
 tomatoes_per_set = 4
-# Work time in minutes
+; Work time in minutes
 work_minutes = 25
-# Small break time in minutes
+; Small break time in minutes
 small_break_minutes = 5
-# Long break time in minutes
+; Long break time in minutes
 long_break_minutes = 15
-# How long does alarm goes on (if sound is enabled)
+; How long does alarm goes on (if sound is enabled)
 alarm_seconds = 20
 
 [KeyBindings]
-# Remove any of the lines below - to not have a binding for respective function
-# Navigate to previous button
+; Remove any of the lines below - to not have a binding for respective function
+; Navigate to previous button
 focus_previous = s-tab,left,h,j
-# Navigate to next button
+; Navigate to next button
 focus_next = tab,right,l,k
 exit_clicked = q
 start = s
