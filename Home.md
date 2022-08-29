@@ -63,17 +63,19 @@ reset_all = a
 
 ### CLI Arguments
 ```
-usage: pydoro [-h] [-e] [--focus] [--no-clock] [--no-sound]
+usage: pydoro [-h] [-e] [--focus] [--no-clock] [--no-sound] [--audio-check] [--version] [--audio-file path]
 
 Terminal Pomodoro Timer
 
 optional arguments:
-  -h, --help   show this help message and exit
-  -e, --emoji  If set, use tomato emoji instead of the ASCII art
-  --focus      focus mode: hides clock and mutes sounds (equivalent to --no-
-               clock and --no-sound)
-  --no-clock   hides clock
-  --no-sound   mutes all sounds
+  -h, --help         show this help message and exit
+  -e, --emoji        If set, use tomato emoji instead of the ASCII art
+  --focus            focus mode: hides clock and mutes sounds (equivalent to --no-clock and --no-sound)
+  --no-clock         hides clock
+  --no-sound         mutes all sounds
+  --audio-check      play audio and exit
+  --version          display version and exit
+  --audio-file path  custom audio file
 ```
 
 ## Developer Guide
