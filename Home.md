@@ -28,6 +28,8 @@ no_clock = False
 no_sound = False
 ; Set this to True to enable emoji tomatoes
 emoji = False
+; Set a file here to play this instead of default bell sound (Optional)
+audio_file = path/file.wav
 
 [Time]
 ; Tomatoes in a set usually this is a 4
