@@ -54,6 +54,17 @@ start = s
 pause = p
 reset = r
 reset_all = a
+
+[Trigger]
+; Custom trigger commands
+; Similar to *args in https://docs.python.org/3/library/subprocess.html#subprocess.run
+; Example: work_state_cmd = ["say", "Working"] 
+work_state_cmd = []
+work_paused_state_cmd = []
+work_resumed_state_cmd = []
+long_break_state_cmd = []
+small_break_state_cmd = []
+exit_cmd = []
 ```
 #### Key Bindings
 * Custom keys allow aliases to be defined. Simply separate them from space
