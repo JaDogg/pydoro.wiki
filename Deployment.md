@@ -1,8 +1,8 @@
 # How to do a deployment using twine
 
-1) Ensure that `README.rst` hash LF line endings. (Twine bug on Windows)
+1) Update `setup.py` to a new version. Do same for all `__init__.py` and `pydoro_tui.py` Commit and push it.
 
-2) Update `setup.py` to a new version. Do same for all `__init__.py` and `pydoro_tui.py` Commit and push it.
+2) Ensure that `README.rst` hash LF line endings. (Twine bug on Windows)
 
 3) Create a git tag and push it (Same as the version in previous step)
 ```
