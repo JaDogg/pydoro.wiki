@@ -107,7 +107,7 @@ Sound can be checked in 2 ways. Run `pydoro --audio-check` or `pydoro` and press
 
 If you still cannot get sound working - Consider using a trigger command to run a program that can notify you. This results in a non-shell subprocess run. (https://docs.python.org/3/library/subprocess.html#subprocess.run).
 
-## Executing as TUI as a python module
+## How to run TUI as a python module
 
 Windows if you are using `py`
 ```
