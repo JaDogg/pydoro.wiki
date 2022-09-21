@@ -1,7 +1,7 @@
 # Welcome to the pydoro 🍅 wiki!
 
 ## Installation
-* Refer [README](https://github.com/JaDogg/pydoro) and `Problems with sound` section if you cannot get audio to work.
+* Refer [README](https://github.com/JaDogg/pydoro) and [Problems with sound](https://github.com/JaDogg/pydoro/wiki#problems-with-sound) section if you cannot get audio to work.
 
 ## Usage
 * Simply run `pydoro` and it will start with the TUI (Text User Interface).
