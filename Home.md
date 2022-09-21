@@ -1,7 +1,7 @@
 # Welcome to the pydoro 🍅 wiki!
 
 ## Installation
-* Refer [README](https://github.com/JaDogg/pydoro)
+* Refer [README](https://github.com/JaDogg/pydoro) and `Problems with sound` section if you cannot get audio to work.
 
 ## Usage
 * Simply run `pydoro` and it will start with the TUI (Text User Interface).
@@ -94,6 +94,30 @@ optional arguments:
 
 ## Developer Guide
 You can find the developer guide [here](https://github.com/JaDogg/pydoro/wiki/Developer-Guide).
+
+## Problems with sound
+Sound can be checked in 2 ways. Run `pydoro --audio-check` or `pydoro` and press `start`.
+
+* If you are on Linux 
+   - Method 1: Install pygame in same virtual environment you install pydoro if you are using `pip` or `pipx`.
+   - Method 2: Install using snapcraft if you are using snapcraft (audio does not work for PopOS). (Snap package is currently maintained by James Tigert)
+* If you are on Windows - `pip install pydoro` or .exe file should work.
+* If you are on MacOS - Install as `pip install "pydoro[audio]"`
+* Any other operating systems - See if pygame works for you and send a PR.
+
+If you still cannot get sound working - Consider using a trigger command to run a program that can notify you. This results in a non-shell subprocess run. (https://docs.python.org/3/library/subprocess.html#subprocess.run).
+
+## Executing as TUI as a python module
+
+Windows if you are using `py`
+```
+py -m pydoro.pydoro_tui
+```
+
+Windows and other operating systems if virtual environment is activated
+```
+python -m pydoro.pydoro_tui
+```
 
 ## License
 ```
